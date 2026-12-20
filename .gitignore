@@ -9,3 +9,10 @@ venv/
 
 .pytest_cache/
 .coverage
+
+# Локальные данные и сборка ДЗ на Go
+/dz/tasks.json
+/dz/demo_tasks.json
+/dz/study-tasks
+/dz/study-tasks.exe
+/dz/.tasks-*
